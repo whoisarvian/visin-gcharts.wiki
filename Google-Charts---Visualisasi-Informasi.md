@@ -200,3 +200,43 @@ Hasilnya akan seperti gambar dibawah ini:
    3. Maka hasilnya akan seperti dibawah ini
 
       ![image](https://user-images.githubusercontent.com/55955184/79099746-0d96bf80-7d8f-11ea-81ba-f381afd8eae2.png)
+
+**Total Biaya Produk**
+
+    1. Update file controllers/Visin.php:
+
+![image](https://user-images.githubusercontent.com/55955184/79110063-d252bb80-7da3-11ea-8088-2c1f5a3857c4.png)
+
+       kemudian edit bagian function index
+   
+![image](https://user-images.githubusercontent.com/55955184/79110107-eac2d600-7da3-11ea-9d11-775b65a15359.png)
+
+    2. Selanjutnya, update juga file views/visin.php:
+
+![image](https://user-images.githubusercontent.com/55955184/79110164-03cb8700-7da4-11ea-9d89-be9a6737259f.png)
+
+    3. Maka hasilnya akan seperti dibawah ini
+
+![image](https://user-images.githubusercontent.com/55955184/79110245-370e1600-7da4-11ea-9adb-94c6bcd32d66.png)
+
+**Biaya @Produk Region**
+
+    1. Update file controllers/Visin.php:
+
+![image](https://user-images.githubusercontent.com/55955184/79110314-59079880-7da4-11ea-8729-50a5af4fc89c.png)
+
+       kemudian edit bagian function index
+
+![image](https://user-images.githubusercontent.com/55955184/79110352-6cb2ff00-7da4-11ea-8cf3-693e90f14b2f.png)
+
+    2. Selanjutnya, update juga file views/visin.php:
+  
+![image](https://user-images.githubusercontent.com/55955184/79110400-85231980-7da4-11ea-9ae1-ce55e0cdc510.png)
+
+    3. Maka hasilnya akan seperti dibawah ini
+
+![image](https://user-images.githubusercontent.com/55955184/79110449-a08e2480-7da4-11ea-8cf6-c0e4292f2341.png)
+
+
+
+_Data UnitCost & Total sedikit di edit (menghapus spasi di dalam data)_
